@@ -35,3 +35,5 @@ F['robots.txt']='User-agent: *\nAllow: /\nSitemap: '+domain+'/sitemap.xml\n';
 F['ads.txt']='# AdSense prep: replace with authorised seller line after approval: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0\n';
 F['favicon.svg']='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" rx="20" fill="'+S.accent+'"/><text x="50" y="68" font-size="58" text-anchor="middle" fill="white" font-family="Arial" font-weight="bold">T</text></svg>';
 for(const[n,c]of Object.entries(F)){const d=path.join('dist',n);fs.mkdirSync(path.dirname(d),{recursive:true});fs.writeFileSync(d,c)}console.log('Built',Object.keys(F).length,'files for',domain);
+
+fs.writeFileSync('dist/googlee5165fe8e7df0405.html','google-site-verification: googlee5165fe8e7df0405.html');
